@@ -10,3 +10,9 @@
 *.dll
 /ServiceControl.Application/bin/Debug/net8.0/ServiceControl.Application.dll
 /ServiceControl.Application/bin/Debug/net8.0/ServiceControl.Domain.dll
+/ServiceControl.IntegrationTests/obj/Debug/net8.0/ref/ServiceControl.IntegrationTests.dll
+/ServiceControl.UnitTests/bin
+*.pdb
+*.cache
+/ServiceControl.UnitTests/obj
+*.txt

@@ -54,6 +54,7 @@ public class ProcessWorkRecordUseCaseTests
 
         var weatherData = new WeatherData(22m, "ensolarado", 65, 1013);
         var workRecord = new WorkRecord(request.ServicoExecutado, request.Data, request.Responsavel, request.Cidade);
+        workRecord.AddWeatherInformation(weatherData);
 
         _validatorMock.Setup(x => x.ValidateAsync(request, It.IsAny<CancellationToken>()))
             .ReturnsAsync(new FluentValidation.Results.ValidationResult());
@@ -116,6 +117,7 @@ public class ProcessWorkRecordUseCaseTests
 
         var weatherData = new WeatherData(temperature, "teste", 65, 1013);
         var workRecord = new WorkRecord(request.ServicoExecutado, request.Data, request.Responsavel, request.Cidade);
+        workRecord.AddWeatherInformation(weatherData);
 
         _validatorMock.Setup(x => x.ValidateAsync(request, It.IsAny<CancellationToken>()))
             .ReturnsAsync(new ValidationResult());

@@ -1,0 +1,60 @@
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+**/logs/
+
+# IDE and editor files
+**/.vs/
+**/.vscode/
+**/.idea/
+*.user
+*.suo
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+*.md
+
+# Docker files themselves
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Test results
+TestResults/
+**/*.trx
+**/*.coverage
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/

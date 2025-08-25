@@ -16,3 +16,14 @@
 *.cache
 /ServiceControl.UnitTests/obj
 *.txt
+/ServiceControl.Domain/obj/Debug
+/ServiceControl.Infrastructure/obj
+/ServiceControl.Infrastructure/obj/Debug/net8.0/ServiceControl.Infrastructure.assets.cache
+/ServiceControl.IntegrationTests/bin
+/ServiceControl.Application/bin
+/ServiceControl.Infrastructure/obj
+/ServiceControl.UnitTests/obj
+*.env
+/dockerfile
+/ServiceControl.UnitTests/obj/ServiceControl.UnitTests.csproj.nuget.dgspec.json
+/ServiceControl.Application/obj/Debug/net8.0/ServiceControl.Application.AssemblyInfoInputs.cache
